@@ -75,7 +75,7 @@
 ### Seçenek 2: Kaynak Koddan 1 Saniyede Derle
 Windows 10/11 ile birlikte gelen `.NET Framework` derleyicisi yeterlidir (Visual Studio bile gerekmez):
 ```bash
-git clone https://github.com/KULLANICI_ADIN/civciv-bilgisayardaki-arkadasim.git
+git clone https://github.com/EnessSahan/civciv-bilgisayardaki-arkadasim.git
 cd civciv-bilgisayardaki-arkadasim
 DERLE.bat
 ```
